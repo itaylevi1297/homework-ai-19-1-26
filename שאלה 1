@@ -1,0 +1,19 @@
+# חישוב שטח משולש ע"י גובה * בסיס בלולאה
+while True:
+     height = float(input("Enter Height : "))
+     while height <= 0:
+         print("invalid")
+         height = float(input("Enter Height : "))
+
+     base = float(input("Enter Base: "))
+     while base <= 0:
+         print("invalid")
+         base = float(input("Enter Base: "))
+
+     Area = height * base / 2
+     print("Area of triangle is:", Area)
+
+     again = input("want to claculate once more? (yes/no):") .strip().lower()
+     if again != "yes":
+            print("thank u come agian;)")
+            break
