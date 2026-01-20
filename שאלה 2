@@ -1,0 +1,28 @@
+while True:
+    class_grades = []
+
+    dani_grade = float(input("dani's grade: "))
+
+    while True:
+        grade = float(input("class grade: "))
+        if grade <= 0 or grade > 100:
+            break
+        else:
+            class_grades.append(grade)
+
+    if len(class_grades) == 0:
+        print("Dani has the highest grade")
+    else:
+        highest_grade = max(class_grades)
+        if dani_grade >= highest_grade:
+            print("Dani has the highest grade")
+        else:
+            print("Dani does not have the highest grade")
+
+    again = input("want to calculate once more? (yes/no): ").strip().lower()
+    if again != "yes":
+        print("thank u come again ;)")
+        break
+
+
+
