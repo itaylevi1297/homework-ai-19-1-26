@@ -16,13 +16,13 @@ while True:
         highest_grade = max(class_grades)
         if dani_grade >= highest_grade:
             print("Dani has the highest grade")
+            print("dani grade is:", dani_grade)
         else:
             print("Dani does not have the highest grade")
+            print("highest grade is:", max(class_grades))
 
     again = input("want to calculate once more? (yes/no): ").strip().lower()
     if again != "yes":
         print("thank u come again ;)")
         break
-
-
 
